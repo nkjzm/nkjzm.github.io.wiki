@@ -101,3 +101,10 @@ https://nkjzm.github.io/#experience
 
 - Twitter(DM解放済み): [@nkjzm](https://twitter.com/nkjzm)
 - メールアドレス: [boomerang.cube@gmail.com](mailto:boomerang.cube@gmail.com)
+
+**書類系**
+
+- [履歴書](https://drive.google.com/open?id=1iw6tbTM3Pol8VmLcYk9zyBxbeSk5F9_w)
+- [職務経歴書](https://drive.google.com/open?id=171nLUc9bkgYBYY5LJMQKCRJks8EFOo7x)
+
+
